@@ -74,3 +74,5 @@ Generated build files and local machine configuration are intentionally ignored.
 ## License
 
 No open-source license has been selected yet.
+
+The source code is public for transparency and feedback. A license may be selected later.
